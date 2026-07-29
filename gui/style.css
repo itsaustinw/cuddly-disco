@@ -1,0 +1,116 @@
+/* Custom Scrollbar for modern aesthetic */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f172a; /* Slate 900 */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155; /* Slate 700 */
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #475569; /* Slate 600 */
+}
+
+/* Animations */
+@keyframes pulse-glow {
+    0%, 100% {
+        box-shadow: 0 0 15px rgba(139, 92, 246, 0.4); /* Violet-500 */
+    }
+    50% {
+        box-shadow: 0 0 25px rgba(139, 92, 246, 0.7);
+    }
+}
+
+.glowing-btn-active {
+    animation: pulse-glow 2s infinite;
+}
+
+/* Glassmorphism effects */
+.glass-panel {
+    background: rgba(30, 41, 59, 0.75); /* Slate 800 with transparency */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-modal {
+    background: rgba(15, 23, 42, 0.9);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Game Card Aspect Ratio and Hover Effect */
+.game-card-img-container {
+    aspect-ratio: 2 / 3;
+    position: relative;
+    overflow: hidden;
+    border-radius: 0.75rem;
+}
+
+.game-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.game-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5), 0 0 20px rgba(139, 92, 246, 0.3);
+}
+
+.game-card-overlay {
+    background: linear-gradient(to top, rgba(15, 23, 42, 0.95) 0%, rgba(15, 23, 42, 0.4) 60%, rgba(15, 23, 42, 0) 100%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.game-card:hover .game-card-overlay {
+    opacity: 1;
+}
+
+/* Pulse red for recording/playtime tracking */
+@keyframes recording-pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+}
+
+.recording-dot {
+    animation: recording-pulse 1.5s infinite;
+}
+
+/* Tab Active Transitions */
+.tab-link {
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+.tab-link.active {
+    color: #a78bfa; /* Violet 400 */
+}
+
+.tab-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: #a78bfa;
+    border-radius: 2px;
+}
+
+/* Custom Grid Columns for super compact library */
+.library-grid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+}
+
+@media (max-width: 640px) {
+    .library-grid {
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    }
+}

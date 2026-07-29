@@ -1,0 +1,27 @@
+{
+    "settings": {
+        "steam_path": "",
+        "xenia_path": "",
+        "xenia_roms_path": "",
+        "theme": "dark"
+    },
+    "games": {
+        "tutorial_01": {
+            "id": "tutorial_01",
+            "title": "Nexus Library Guide & Tutorial",
+            "platform": "PC",
+            "executable": "https://github.com/itsaustinw/cuddly-disco",
+            "arguments": "",
+            "cover_url": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&auto=format&fit=crop&q=80",
+            "genre": "Instructional Guide",
+            "release_year": "2026",
+            "developer": "Nexus Sorter Team",
+            "playtime": 0.0,
+            "last_played": "",
+            "status": "unplayed",
+            "rating": 5,
+            "favorite": true,
+            "notes": "Welcome to Nexus!\n\nThis is your multi-platform console and PC game library. Here are some quick things you can try:\n1. Hover over this card and click the 'Play' button. This will start an active play session and display the real-time tracking overlay with a stopwatch.\n2. Click the star icon to pin/unpin titles in your library.\n3. Click 'Details & Edit' on this card to explore how you can adjust ratings, write notes, and customize titles.\n4. Go to 'Settings' on the sidebar to auto-scan your entire Steam Library and configure Xenia Canary for Xbox 360 emulation scanning.\n\nEnjoy managing your collection!"
+        }
+    }
+}
